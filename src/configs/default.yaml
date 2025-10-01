@@ -1,0 +1,19 @@
+experiment_name: "scrap_sim_baseline"
+
+data_dir: "./data"
+train_dir: "./data/train"
+val_dir: "./data/val"        
+num_classes: 5               
+model_name: "resnet18"       
+img_size: 224
+
+batch_size: 32
+num_workers: 4
+epochs: 10
+lr: 0.001
+weight_decay: 0.0005
+patience: 5
+
+out_dir: "."
+class_names_file: "./data/classes.txt"
+confidence_threshold: 0.60

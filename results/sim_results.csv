@@ -1,0 +1,4 @@
+timestamp,filename,pred_class,confidence,low_conf
+2025-10-01T21:11:49,glass1.jpg,glass,0.9998,False
+2025-10-01T21:11:50,paper1.jpg,paper,0.9837,False
+2025-10-01T21:11:51,plastic1.jpg,plastic,0.4800,True
